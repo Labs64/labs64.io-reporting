@@ -23,7 +23,7 @@
     <properties>
         <!-- API VERSIONS -->
         <reporting.version>v1</reporting.version>
-        <aws-sdk.version>2.57.8</aws-sdk.version>
+        <aws-sdk.version>2.61.4</aws-sdk.version>
 
         <!-- Ahead of what Spring Boot and the parent manage; drop each once the parent or Boot ships at least that
              version. Security pins shared by every service (Jackson, OpenTelemetry, guava, gRPC, springdoc) live in
