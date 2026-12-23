@@ -10,7 +10,7 @@
 # Labs64.IO Quickstart: https://labs64.io/docs/getting-started/quickstart/
 services:
   clickhouse:
-    image: clickhouse/clickhouse-server:26.10
+    image: clickhouse/clickhouse-server:26.12
     environment:
       CLICKHOUSE_USER: admin
       CLICKHOUSE_PASSWORD: admin
