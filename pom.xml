@@ -45,7 +45,7 @@
         <!-- renovate: datasource=maven depName=org.junit:junit-bom -->
         <junit-jupiter.version>6.1.3</junit-jupiter.version>
         <!-- renovate: datasource=maven depName=org.mockito:mockito-bom -->
-        <mockito.version>5.24.0</mockito.version>
+        <mockito.version>5.25.0</mockito.version>
         <!-- renovate: datasource=maven depName=net.bytebuddy:byte-buddy -->
         <byte-buddy.version>1.18.17-jdk5</byte-buddy.version>
         <!-- renovate: datasource=maven depName=com.jayway.jsonpath:json-path -->
